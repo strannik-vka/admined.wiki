@@ -25,11 +25,53 @@
 </pre>
 
 ## admin.js
-Создаем js файл который подключен в html странице
+Наконец, нам нужно создать js файл для запуска Admined
 <pre>
 // Импортируем admined
 import Admined from 'admined';
 
-// Создаем страницу
-Admined.page('post', 'Новости', {...});
+// Создаем страницу Новости
+Admined.page('post', 'Новости', {
+    form: [
+        {
+            name: 'id',
+            placeholder: 'ID',
+            center: true,
+            readonly: true
+        },
+        {
+            name: 'category_id',
+            placeholder: 'Категория',
+            type: 'select'
+        },
+        {
+            name: 'name',
+            placeholder: 'Название'
+        },
+        {
+            name: 'image',
+            placeholder: 'Обложка',
+            type: 'file'
+        },
+        {
+            name: 'text',
+            placeholder: 'Текст',
+            type: 'text'
+        },
+        {
+            name: 'published',
+            placeholder: 'Опубликован',
+            type: 'switch'
+        },
+        {
+            name: 'created_at',
+            placeholder: 'Дата публикации',
+            description: 'Формат 2022-03-14 16:59',
+            type: 'datetime'
+        }
+    ]
+});
+
+// По аналогии дальше создаем нужные страницы
+Admined.page('user', 'Пользователи', {...});
 </pre>
