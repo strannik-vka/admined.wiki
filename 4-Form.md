@@ -77,5 +77,35 @@ switch - Переключение<br>
 datetime - Дата и время<br>
 select - Выбор из списка</td>
 </tr>
+<tr>
+<td>defaultOption</td>
+<td>boolean</td>
+<td>true</td>
+<td>При значении false, пустой option в select не отображается, актуально при type: 'select'</td>
+</tr>
+<tr>
+<td>upload_queue</td>
+<td>boolean</td>
+<td>true</td>
+<td>Загрузка файлов по очереди (для массива файлов), актуально при type: 'file'</td>
+</tr>
+<tr>
+<td>defaultOption</td>
+<td>boolean</td>
+<td>true</td>
+<td>При значении false, пустой option в select не отображается, актуально при type: 'select'</td>
+</tr>
+<tr>
+<td>href</td>
+<td>string</td>
+<td></td>
+<td>Ссылка открывается по клику на поле в списке записей, может содержать {ключ} из любого поля, к примеру: /admin?admined_model=comment&post_id={id}</td>
+</tr>
+<tr>
+<td>target</td>
+<td>string</td>
+<td>self</td>
+<td>Атрибут target если указана ссылка в href</td>
+</tr>
 </tbody>
 </table>
