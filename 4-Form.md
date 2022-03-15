@@ -69,13 +69,13 @@ Admined.page('post', 'Новости', {
 <td>string</td>
 <td>string</td>
 <td>Устанавливает тип поля, возможные типы:<br>
-'string' - Строковое поле<br>
-'text' - Текстовое поле<br>
-'texteditor' - Визуальный редактор<br>
-'file' - Выбор файла<br>
-'switch' - Переключение<br>
-'datetime' - Дата и время<br>
-'select' - Выбор из списка</td>
+string - Строковое поле<br>
+text - Текстовое поле<br>
+texteditor - Визуальный редактор<br>
+file - Выбор файла<br>
+switch - Переключение<br>
+datetime - Дата и время<br>
+select - Выбор из списка</td>
 </tr>
 </tbody>
 </table>
