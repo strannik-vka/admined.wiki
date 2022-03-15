@@ -90,12 +90,6 @@ select - Выбор из списка</td>
 <td>Загрузка файлов по очереди (для массива файлов), актуально при type: 'file'</td>
 </tr>
 <tr>
-<td>defaultOption</td>
-<td>boolean</td>
-<td>true</td>
-<td>При значении false, пустой option в select не отображается, актуально при type: 'select'</td>
-</tr>
-<tr>
 <td>href</td>
 <td>string</td>
 <td></td>
