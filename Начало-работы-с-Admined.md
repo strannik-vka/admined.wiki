@@ -25,6 +25,7 @@
 </pre>
 
 ## admin.js
+Создаем js файл который подключен в html странице
 <pre>
 // Импортируем admined
 import Admined from 'admined';
