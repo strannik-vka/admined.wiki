@@ -75,7 +75,15 @@ texteditor - Визуальный редактор<br>
 file - Выбор файла<br>
 switch - Переключение<br>
 datetime - Дата и время<br>
-select - Выбор из списка</td>
+select - Выбор из списка<br>
+constructor - Конструктор, в этой области можно создавать любые поля из заранее указанных в параметре fields
+</td>
+</tr>
+<tr>
+<td>fields</td>
+<td>array</td>
+<td></td>
+<td>Массив объектов с полями, актуально при type: 'constructor'</td>
 </tr>
 <tr>
 <td>defaultOption</td>
