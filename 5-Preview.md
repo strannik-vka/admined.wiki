@@ -30,12 +30,12 @@ Admined.page('post', 'Новости', {
 <td>При необходимости можно указать селектор на конкретный html кусок</td>
 </tr>
 <tr>
-<tr>
 <td>styles</td>
 <td>url</td>
 <td>стили из html</td>
 <td>При необходимости можно отдельно указать ссылку на стили для html куска</td>
 </tr>
+<tr>
 <td>render</td>
 <td>function</td>
 <td></td>
