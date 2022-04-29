@@ -2,7 +2,7 @@
 <pre>
 Admined.page('post', 'Новости', {
     preview: {
-        htmlUrl: 'http://localhost/news/preview'
+        html: 'http://localhost/news/preview'
     }
 });
 </pre>
