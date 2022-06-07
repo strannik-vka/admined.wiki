@@ -32,7 +32,7 @@ Admined.page('post', 'Новости', {
 <tbody>
 <tr>
 <td>selectedCount</td>
-<td>bool</td>
+<td>boolean</td>
 <td>false</td>
 <td>Отображать счетчик выбранных записей на кнопке</td>
 </tr>
