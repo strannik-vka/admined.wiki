@@ -31,6 +31,13 @@ Admined.page('post', 'Новости', {
 </thead>
 <tbody>
 <tr>
+<td>selectedCount</td>
+<td>bool</td>
+<td>false</td>
+<td>Отображать счетчик выбранных записей на кнопке</td>
+</tr>
+<tr>
+<tr>
 <td>href</td>
 <td>string</td>
 <td></td>
