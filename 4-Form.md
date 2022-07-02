@@ -80,6 +80,12 @@ constructor - Конструктор, в этой области можно со
 </td>
 </tr>
 <tr>
+<td>url</td>
+<td>string</td>
+<td></td>
+<td>Ajax поиск другому разделу из админки, указывать url, например: /admin/user, актуально при type: 'select'</td>
+</tr>
+<tr>
 <td>defaultOption</td>
 <td>boolean</td>
 <td>true</td>
